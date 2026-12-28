@@ -1,0 +1,5 @@
+schema_version: "1"
+bindings:
+  kind:heading: title
+  kind:paragraph: body
+  kind:table: table

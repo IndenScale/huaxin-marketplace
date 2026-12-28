@@ -1,0 +1,4 @@
+interface:
+  display_name: "商务标业绩与证照核对"
+  short_description: "按标段条款核对逐项证明、装订页码、订单归属、重复列报及证照有效期。"
+  default_prompt: "使用 $check-bid-evidence 依据本标段生效条款，列出业绩证明缺件、引用错页、重复计数风险及证照到期情况。"

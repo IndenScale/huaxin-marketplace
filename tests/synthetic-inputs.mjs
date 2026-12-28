@@ -1,6 +1,8 @@
+import {domainInput} from "./domain-inputs.mjs";
 // 仅用于程序验证的抽象字段与合成数值，不包含业务材料或业务案例。
 const lines=['a=10 b=2','a=11','x','y','z','a / b * 100 U','gt 400','F1 R1 S1','K1','2026-02-28','2026-02-30','true false','0'];
 export function synthetic(group) {
+  if (["G8","G9","G10"].includes(group)) return domainInput(group);
   const body=lines.join('\n');
   const ref=quote=>({sourceId:'S',start:body.indexOf(quote),locator:'合成字符 '+body.indexOf(quote),quote});
   const base={schema:'huaxin-workshop-input/1',group,fixture:true,scope:'抽象协议与规则测试',sources:[{id:'S',title:'合成技术测试文本',version:'T1',text:body}]};

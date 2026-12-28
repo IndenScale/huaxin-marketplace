@@ -18,7 +18,7 @@ try {
   git(['init','--quiet']);git(['fetch','--quiet','--depth=1','--no-tags',repository+'.git',ref]);git(['checkout','--quiet','--detach','FETCH_HEAD']);
   const commit=git(['rev-parse','HEAD']).stdout.trim();
   const acquire=async(spec,visit)=>{assert(spec.url===repository+'.git');assert(!spec.ref||spec.ref===ref||spec.ref===commit);return visit(directory,commit,async args=>git(args));};
-  const market=await readRepositoryMarket(repositorySpec(repository,commit),{acquire});assert.deepEqual(market.issues,[]);assert.equal(market.entries.length,10);
+  const market=await readRepositoryMarket(repositorySpec(repository,commit),{acquire});assert.deepEqual(market.issues,[]);assert.equal(market.entries.length,3+scenarios.length);
   const checks=[];
   for(const s of scenarios){
     const entry=market.entries.find(e=>e.entry.name===s.name);assert(entry);assert.equal(entry.entry.version,'0.1.0');

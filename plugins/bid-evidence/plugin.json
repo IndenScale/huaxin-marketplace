@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "bid-evidence",
+  "displayName": "商务标业绩与证照核对",
+  "version": "0.1.0",
+  "description": "按标段条款核对逐项证明、装订页码、订单归属、重复列报及证照有效期。",
+  "author": {
+    "name": "华信"
+  },
+  "license": "MIT",
+  "category": "documents",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "商务标业绩与证照核对",
+        "shortDescription": "按标段条款核对逐项证明、装订页码、订单归属、重复列报及证照有效期。",
+        "capabilities": []
+      }
+    }
+  }
+}

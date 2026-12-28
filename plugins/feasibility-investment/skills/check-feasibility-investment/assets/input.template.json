@@ -1,0 +1,109 @@
+{
+  "schema": "huaxin-workshop-input/1",
+  "group": "G10",
+  "fixture": false,
+  "scope": "",
+  "sources": [
+    {
+      "id": "",
+      "title": "",
+      "version": "",
+      "text": ""
+    }
+  ],
+  "basis": {
+    "project": "",
+    "tax": "",
+    "boundary": "",
+    "feeNames": [
+      ""
+    ],
+    "evidence": {
+      "sourceId": "",
+      "start": 0,
+      "locator": "",
+      "quote": ""
+    }
+  },
+  "work": [
+    {
+      "id": "",
+      "project": "",
+      "submitted": "",
+      "approved": "",
+      "evidence": {
+        "sourceId": "",
+        "start": 0,
+        "locator": "",
+        "quote": ""
+      }
+    }
+  ],
+  "approvedTotal": {
+    "project": "",
+    "value": "",
+    "evidence": {
+      "sourceId": "",
+      "start": 0,
+      "locator": "",
+      "quote": ""
+    }
+  },
+  "rate": {
+    "project": "",
+    "tax": "",
+    "boundary": "",
+    "unit": "",
+    "evidence": {
+      "sourceId": "",
+      "start": 0,
+      "locator": "",
+      "quote": ""
+    },
+    "value": ""
+  },
+  "fees": [
+    {
+      "project": "",
+      "tax": "",
+      "boundary": "",
+      "unit": "",
+      "evidence": {
+        "sourceId": "",
+        "start": 0,
+        "locator": "",
+        "quote": ""
+      },
+      "name": "",
+      "value": ""
+    }
+  ],
+  "budget": {
+    "project": "",
+    "tax": "",
+    "boundary": "",
+    "unit": "",
+    "evidence": {
+      "sourceId": "",
+      "start": 0,
+      "locator": "",
+      "quote": ""
+    },
+    "value": ""
+  },
+  "report": {
+    "project": "",
+    "tax": "",
+    "boundary": "",
+    "unit": "",
+    "evidence": {
+      "sourceId": "",
+      "start": 0,
+      "locator": "",
+      "quote": ""
+    },
+    "development": "",
+    "total": "",
+    "balance": ""
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "可研工作量与投资复核"
+  short_description: "分开核对申报与核定人天，按工价复算开发费、总投资和预算余额，标出税基、范围与费用缺口。"
+  default_prompt: "使用 $check-feasibility-investment 复算可研投资，逐项说明核定量、费用缺口和预算差额的来源。"

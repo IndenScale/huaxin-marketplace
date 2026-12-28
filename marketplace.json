@@ -113,6 +113,39 @@
         "name": "华信"
       },
       "source": "./plugins/hui-form-preparation"
+    },
+    {
+      "name": "drawing-register",
+      "displayName": "施工图目录与跨图核对",
+      "description": "逐张对照图纸目录、标题栏和跨图索引，复算毫米尺寸链，列出缺图、错版和待核位置。",
+      "version": "0.1.0",
+      "category": "engineering",
+      "author": {
+        "name": "华信"
+      },
+      "source": "./plugins/drawing-register"
+    },
+    {
+      "name": "bid-evidence",
+      "displayName": "商务标业绩与证照核对",
+      "description": "按标段条款核对逐项证明、装订页码、订单归属、重复列报及证照有效期。",
+      "version": "0.1.0",
+      "category": "documents",
+      "author": {
+        "name": "华信"
+      },
+      "source": "./plugins/bid-evidence"
+    },
+    {
+      "name": "feasibility-investment",
+      "displayName": "可研工作量与投资复核",
+      "description": "分开核对申报与核定人天，按工价复算开发费、总投资和预算余额，标出税基、范围与费用缺口。",
+      "version": "0.1.0",
+      "category": "engineering",
+      "author": {
+        "name": "华信"
+      },
+      "source": "./plugins/feasibility-investment"
     }
   ]
 }
