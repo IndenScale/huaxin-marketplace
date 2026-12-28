@@ -1,0 +1,4 @@
+interface:
+  display_name: "施工图目录与跨图核对"
+  short_description: "逐张对照图纸目录、标题栏和跨图索引，复算毫米尺寸链，列出缺图、错版和待核位置。"
+  default_prompt: "使用 $check-drawing-register 核对本册施工图，列出缺图、重号、跨图索引和尺寸差异，标出原页。"

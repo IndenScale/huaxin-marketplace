@@ -1,0 +1,21 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "feasibility-investment",
+  "displayName": "可研工作量与投资复核",
+  "version": "0.1.0",
+  "description": "分开核对申报与核定人天，按工价复算开发费、总投资和预算余额，标出税基、范围与费用缺口。",
+  "author": {
+    "name": "华信"
+  },
+  "license": "MIT",
+  "category": "engineering",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "可研工作量与投资复核",
+        "shortDescription": "分开核对申报与核定人天，按工价复算开发费、总投资和预算余额，标出税基、范围与费用缺口。",
+        "capabilities": []
+      }
+    }
+  }
+}

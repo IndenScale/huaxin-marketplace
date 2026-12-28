@@ -1,0 +1,6 @@
+schema_version: "1"
+target_format: markdown
+registered_styles:
+  title: {element_types: [heading], intents: {structure: heading, level: 1}, native_id: atx}
+  body: {element_types: [paragraph], intents: {structure: body}, native_id: plain}
+  table: {element_types: [table], intents: {structure: table}, native_id: pipe-table}

@@ -1,0 +1,35 @@
+schema_version: "2"
+domain: domain.py:plugin
+datasets:
+  materials:
+    sources:
+      evidence: input.json
+connectors:
+  checks:
+    dataset: materials
+    handler: review
+policy:
+  dependencies: [domain.py, scripts/run.mjs, scripts/review.mjs, scripts/common.mjs, assets/rules.json, drafts/review.blocks.yaml]
+  required_assertions:
+    HX-REVIEW-COVERAGE: []
+  required_reports:
+    HX-REVIEW-FINDINGS: []
+content:
+  entry_draft: review
+  drafts:
+    review:
+      title: 专业预审核对单
+      source: drafts/review.blocks.yaml
+  slots:
+    rows: {provider: audit, property: rows, value_kind: table_model}
+presentations:
+  markdown:
+    target_format: markdown
+    renderer: markdown
+    output: dist/review.md
+    style_architecture: notes
+style_architectures:
+  notes:
+    target_format: markdown
+    registered_styles: presentation/styles.yaml
+    bindings: presentation/bindings.yaml

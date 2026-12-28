@@ -1,0 +1,17 @@
+schema_version: "1"
+blocks:
+  - id: title
+    parent_id: document
+    kind: heading
+    mode: fixed
+    content: 专业预审核对单
+  - id: context
+    parent_id: title
+    kind: paragraph
+    mode: fixed
+    content: 核对范围限于提供的结构化记录。差异请回查原件，待核项先补证，未覆盖的检查另行确认适用性。本单供专业人员复核。
+  - id: checks
+    parent_id: title
+    kind: table
+    mode: parametric
+    content: "[[rows]]"

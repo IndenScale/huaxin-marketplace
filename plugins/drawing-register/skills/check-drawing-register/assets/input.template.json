@@ -1,0 +1,69 @@
+{
+  "schema": "huaxin-workshop-input/1",
+  "group": "G8",
+  "fixture": false,
+  "scope": "",
+  "sources": [
+    {
+      "id": "",
+      "title": "",
+      "version": "",
+      "text": ""
+    }
+  ],
+  "closed": false,
+  "register": [
+    {
+      "no": "",
+      "title": "",
+      "revision": "",
+      "evidence": {
+        "sourceId": "",
+        "start": 0,
+        "locator": "",
+        "quote": ""
+      }
+    }
+  ],
+  "sheets": [
+    {
+      "no": "",
+      "title": "",
+      "revision": "",
+      "evidence": {
+        "sourceId": "",
+        "start": 0,
+        "locator": "",
+        "quote": ""
+      },
+      "links": [
+        {
+          "target": "",
+          "evidence": {
+            "sourceId": "",
+            "start": 0,
+            "locator": "",
+            "quote": ""
+          }
+        }
+      ]
+    }
+  ],
+  "chains": [
+    {
+      "id": "",
+      "sheet": "",
+      "parts": [
+        "",
+        ""
+      ],
+      "overall": "",
+      "evidence": {
+        "sourceId": "",
+        "start": 0,
+        "locator": "",
+        "quote": ""
+      }
+    }
+  ]
+}
